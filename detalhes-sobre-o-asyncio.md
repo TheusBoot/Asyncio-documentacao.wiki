@@ -1,6 +1,6 @@
 # Welcome to the Asyncio-documentacao wiki!
 
-``python
+`python3
 import asyncio
 
 async def factorial(name, number):
@@ -36,4 +36,4 @@ asyncio.run(main())
 #     Task C: factorial(4) = 24
 #     [2, 6, 24]
 
-´´
+´
