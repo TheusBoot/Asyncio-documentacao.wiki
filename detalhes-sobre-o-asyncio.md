@@ -36,4 +36,4 @@ asyncio.run(main())
 #     Task C: factorial(4) = 24
 #     [2, 6, 24]
 
-```
+```python3
