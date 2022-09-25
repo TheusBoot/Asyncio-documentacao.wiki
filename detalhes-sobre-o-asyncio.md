@@ -1,6 +1,6 @@
 # Welcome to the Asyncio-documentacao wiki!
 
-``
+``python
 import asyncio
 
 async def factorial(name, number):
