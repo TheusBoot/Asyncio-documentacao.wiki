@@ -37,3 +37,13 @@ asyncio.run(main())
 #     [2, 6, 24]
 
 ```
+
+
+```python3
+`try:
+# execute o código
+except:
+# se caso algo ocorer de errado ou algo não esperado
+finally:
+#Não importa oq ocorreu, irei executar da mesma forma.
+```
